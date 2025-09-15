@@ -1,0 +1,6 @@
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\config\EcsDatasourceConfig.java
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\consume\EcsDataConsume.java
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\mapper\EcsEntityMapper.java
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\model\StaffEntity.java
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\repository\EcsStaffRepository.java
+D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0\event-club-system\src\main\java\com\dat\api\event\service\EcsStaffService.java

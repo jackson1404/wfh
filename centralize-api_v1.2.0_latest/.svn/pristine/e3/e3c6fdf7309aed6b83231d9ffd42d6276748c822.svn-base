@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: api-service
+  datasource:
+    wfh:
+      enabled: true
+      url: jdbc:mysql://localhost:3306/wfh-api1
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    ecs:
+      enabled: true
+      url: jdbc:mysql://localhost:3306/event_clone1
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    whm:
+      enabled: true
+      url: jdbc:mysql://localhost:3306/whm-api1
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    csmis:
+      enabled: true
+      url: jdbc:mysql://localhost:3306/csmis-api1
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+api-url:
+  employee-info: http://localhost:9090/api/employee
+  status: http://localhost:9090/api/flg
+
+file:
+  fileName: backup/data.json
+
+logging:
+  service-loggers:
+    wfh: WFH
+    whm: WHM
+    csmis: CSMIS
+    ecs: ECS
+
+log-rotation:
+  source-dir: logs
+  archive-dir: archived-logs
+  schedule: "0 * * * * *"

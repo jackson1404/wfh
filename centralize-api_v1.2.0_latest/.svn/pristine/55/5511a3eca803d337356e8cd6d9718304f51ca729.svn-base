@@ -1,0 +1,50 @@
+spring:
+  application:
+    name: api-service
+  datasource:
+    wfh:
+      url: jdbc:mysql://10.1.8.67:3306/event
+      username: myuser
+      password: mypassword
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    ecs:
+      url: jdbc:mysql://localhost:3306/event
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    whm:
+      url: jdbc:mysql://localhost:3306/whm
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    csmis:
+      url: jdbc:mysql://localhost:3306/csmis
+      username: ENC(YYsYkP2yo/YQ5Toz98BKApE6M4yBBjPg1pcrUntUGnGu8fHRLtb8Ic8Yu0XYj8JI)
+      password: ENC(NlFtq4bypjlf6thxvOE00eexLd1JI0PCccLSD40sIqWYyY82Kh0AEVGFy7spFxZ4)
+      driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+api:
+  url:
+    info: http://localhost:9090/api/employee
+    flg: http://localhost:9090/api/flg
+
+file:
+  fileName: backup/data.json
+
+logging:
+  service-loggers:
+    wfh: WFH
+    whm: WHM
+    csmis: CSMIS
+    ecs: ECS
+
+
+log-rotation:
+  source-dir: logs
+  archive-dir: archived-logs
+  schedule: "0 * * * * *"

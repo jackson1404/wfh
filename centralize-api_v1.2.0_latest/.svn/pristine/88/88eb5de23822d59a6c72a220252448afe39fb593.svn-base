@@ -1,0 +1,7 @@
+com\dat\api\event\repository\EcsStaffRepository.class
+com\dat\api\event\consume\EcsDataConsume.class
+com\dat\api\event\model\StaffEntity$StaffEntityBuilder.class
+com\dat\api\event\service\EcsStaffService.class
+com\dat\api\event\model\StaffEntity.class
+com\dat\api\event\config\EcsDatasourceConfig.class
+com\dat\api\event\mapper\EcsEntityMapper.class

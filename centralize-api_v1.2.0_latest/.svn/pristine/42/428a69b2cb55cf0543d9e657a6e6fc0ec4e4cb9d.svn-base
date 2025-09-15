@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/api-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/catering-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/event-club-system/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/log-rotation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/work-from-home/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/working-hour-management/src/main/java" charset="UTF-8" />
+  </component>
+</project>

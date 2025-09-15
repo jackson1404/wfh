@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f2bd95a1-7fe0-4d1e-9926-edcf620a7353" name="Changes" comment="fix syntax error">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-service/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/api-service/src/main/resources/application-dev.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="31dHB9RHUDHsfMohB4JYHChcRlT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ApiServiceApp.executor": "Run",
+    "Maven.centralize-api [clean].executor": "Run",
+    "Maven.centralize-api [install].executor": "Run",
+    "Maven.centralize-api [jasypt:encrypt-value...].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true"
+  }
+}]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn jasypt:encrypt-value -Djasypt.encryptor.password=admin -Djasypt.plugin.value=root " />
+      <command value="mvn jasypt:encrypt-value -Djasypt.encryptor.password=admin -Djasypt.plugin.value=admin " />
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="ApiServiceApp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.dat.api.ApiServiceApp" />
+      <module name="api-service" />
+      <option name="VM_PARAMETERS" value="-Djasypt.encryptor.password=admin" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.dat.api.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ApiServiceApp" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration" cleanupOnStartRun="true">
+    <configuration>C:\Users\25-00294\AppData\Roaming\Subversion</configuration>
+    <supportedVersion>125</supportedVersion>
+  </component>
+  <component name="SvnFileUrlMappingImpl">
+    <option name="myMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0" />
+          <option name="myCopyRoot" value="D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+    <option name="myMoreRealMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0" />
+          <option name="myCopyRoot" value="D:\workspace\centralized-api-workspace\dev_branch\centralize-api_v1.2.0" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f2bd95a1-7fe0-4d1e-9926-edcf620a7353" name="Changes" comment="" />
+      <created>1755846890936</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755846890936</updated>
+    </task>
+    <task id="LOCAL-00001" summary="fix syntax error">
+      <option name="closed" value="true" />
+      <created>1755846999103</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755846999103</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="fix syntax error" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix syntax error" />
+  </component>
+</project>

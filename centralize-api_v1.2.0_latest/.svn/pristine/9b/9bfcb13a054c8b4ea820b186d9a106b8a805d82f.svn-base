@@ -1,0 +1,3 @@
+com\dat\api\log_rotation\service\LogRotationService.class
+com\dat\api\log_rotation\config\LogRotationProperties.class
+com\dat\api\log_rotation\utils\HalfYearFormatter.class

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="api-service" />
+        <module name="api-core" />
+        <module name="wfh" />
+        <module name="event" />
+        <module name="whm" />
+        <module name="csmis" />
+        <module name="log-rotation" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="api-app" target="21" />
+      <module name="work-from-home" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-app" options="-parameters" />
+      <module name="api-core" options="-parameters" />
+      <module name="api-service" options="-parameters" />
+      <module name="centralize-api" options="" />
+      <module name="csmis" options="-parameters" />
+      <module name="event" options="-parameters" />
+      <module name="log-rotation" options="-parameters" />
+      <module name="wfh" options="-parameters" />
+      <module name="whm" options="-parameters" />
+    </option>
+  </component>
+</project>
